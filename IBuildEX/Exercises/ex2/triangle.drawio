@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Page-1" id="tfWEN5_EeuzdMBUTCiNz">
+    <mxGraphModel dx="1042" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="GeometricObject" vertex="1">
+          <mxGeometry height="190" width="280" x="190" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-2" parent="SiOUbq9mfffC_2KEkRVJ-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="-color : String&lt;div&gt;-filled : boolean&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-3" parent="SiOUbq9mfffC_2KEkRVJ-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-4" parent="SiOUbq9mfffC_2KEkRVJ-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+GeometricObject()&lt;div&gt;+getColor() :string&lt;/div&gt;&lt;div&gt;+setColor(color:string) : void&lt;/div&gt;&lt;div&gt;+isFilled() : boolean&amp;nbsp;&lt;/div&gt;&lt;div&gt;+setFilled(filled:boolean) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="280" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Triangle" vertex="1">
+          <mxGeometry height="300" width="310" x="190" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-6" parent="SiOUbq9mfffC_2KEkRVJ-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="-side1 : double&lt;div&gt;-side2 : double&lt;/div&gt;&lt;div&gt;-side3 : double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="310" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-7" parent="SiOUbq9mfffC_2KEkRVJ-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-8" parent="SiOUbq9mfffC_2KEkRVJ-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+Triangle()&lt;div&gt;+Triangle(double side1, double side2, double side3)&lt;/div&gt;&lt;div&gt;+getSide1() : double&amp;nbsp;&lt;/div&gt;&lt;div&gt;+&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;getSide2() : double&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;getSide3() : double&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+getArea() : double&lt;/div&gt;&lt;div&gt;+getPerimeter() : double&amp;nbsp;&lt;/div&gt;&lt;div&gt;+toString() : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="182" width="310" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="SiOUbq9mfffC_2KEkRVJ-10" edge="1" parent="1" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.875;exitY=-0.01;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.54;entryY=1.041;entryDx=0;entryDy=0;entryPerimeter=0;" target="SiOUbq9mfffC_2KEkRVJ-4" value="Extends">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="345.63" y="437" as="sourcePoint" />
+            <mxPoint x="344.38" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
